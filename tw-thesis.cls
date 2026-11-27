@@ -340,10 +340,11 @@
    \ifnum\twget{d.verification.bold.#1}=1\bfseries\else\mdseries\fi #2\par}}
 
 \newdimen\tw@cone \newdimen\tw@ctwo \newdimen\tw@pair
+\newsavebox\tw@vlabel
 \newcommand\tw@vrow[3]{% height, left cell, right cell; both bottom-aligned
   \hbox to\linewidth{%
-    \parbox[b][#1][b]{\tw@cone}{\raggedleft #2}%
-    \parbox[b][#1][b]{\tw@ctwo}{\centering #3}}}
+    \parbox[b][#1][b]{\tw@cone}{\raggedleft\strut #2\par}%
+    \parbox[b][#1][b]{\tw@ctwo}{\centering\strut #3\par}}}
 \newcommand\tw@vrule[1]{\rule[-0.2em]{#1}{0.8pt}}
 
 \newcommand\tw@verification{%
@@ -373,9 +374,16 @@
     \tw@vrow{\twget{d.verification.row.2}}{}{\twget{cfg.strings.committee-advisor}}%
     \tw@vrow{\twget{d.verification.row.3}}{}{\hbox to\tw@ctwo{\tw@vrule{\tw@pair}\hfil\tw@vrule{\tw@pair}}}%
     \tw@vrow{\twget{d.verification.row.4}}{}{\hbox to\tw@ctwo{\tw@vrule{\tw@pair}\hfil\tw@vrule{\tw@pair}}}%
+    % A long school-specific director label gets its natural width, without wrapping.
+    \sbox\tw@vlabel{\twget{cfg.strings.director}}%
+    \ifdim\wd\tw@vlabel>\tw@cone
+      \tw@cone=\dimexpr\wd\tw@vlabel+1pt\relax
+      \tw@ctwo=\dimexpr\linewidth-\tw@cone\relax
+    \fi
     \tw@vrow{\twget{d.verification.row.5}}{\twget{cfg.strings.director}}{%
       \hspace*{\twget{d.verification.director-indent}}%
-      \raisebox{-\twget{d.verification.dy}}{\hspace*{\twget{d.verification.dx}}\tw@vrule{\tw@ctwo}}}}%
+      \raisebox{-\twget{d.verification.dy}}{\hspace*{\twget{d.verification.dx}}%
+        \tw@vrule{\dimexpr\tw@ctwo-\twget{d.verification.director-indent}-\twget{d.verification.dx}\relax}}}}%
   \endgroup
   \vspace{\stretch{\twget{d.verification.flex-end}}}%
   \clearpage}
