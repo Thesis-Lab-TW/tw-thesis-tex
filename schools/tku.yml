@@ -9,3 +9,7 @@
 
 university: "淡江大學"
 university-en: "Tamkang University"
+
+watermark: # official: https://www.lib.tku.edu.tw/File/Userfiles/0000000013/files/wm_c.pdf (PDF（未含點陣影像）)
+  image: "/assets/watermarks/tku.pdf"
+  width: 100 # %

@@ -9,3 +9,7 @@
 
 university: 國立澎湖科技大學
 university-en: National Penghu University of Science and Technology
+
+watermark: # official: https://www.npu.edu.tw/df_ufiles/142/浮水印_新.bmp (319 × 304 px)
+  image: "/assets/watermarks/npu.png"
+  width: 50 # %

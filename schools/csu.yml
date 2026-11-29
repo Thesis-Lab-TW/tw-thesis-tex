@@ -14,3 +14,8 @@ layout:
     top: 2.3
     bottom: 3.5
     right: 2.5
+
+watermark: # official: https://c002.csu.edu.tw/app/index.php?Action=downloadfile&file=WmdaekRZVW92Zno5aExMbTVkVCtlMDZvMmpxYzMrSFFyVEl4T2NtS1MzMnpGdmZYd0psYkc4WXJ4ZG04Zkdhc0s2dlRLZ0NJY1NzWjBkRWNwM3l1SmlsVUgrSVRZWEE2WlBKeEFISDFaQms9&fname=Rm9jcDlIMmNsR0NBQUFPSVJlNStGV3ZtaEVpUCtQNmtqZnA0c2NnRWo1UzJhVlVLNUs2WW14UG0vNlYrdmZHTjZiQTdhY2EwVG9sNUxuODEwNitxbENsVUgrSVRZWEE2WlBKeEFISDFaQms9&cg=2284 (1484 × 945 px)
+  image: "/assets/watermarks/csu.png"
+  width: 60 # %
+  opacity: 15 # %, washed out so the text stays readable

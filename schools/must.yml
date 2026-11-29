@@ -25,3 +25,7 @@ layout:
     - 18
     - 14
     - 12
+
+watermark: # official: https://cloud.ncl.edu.tw/school_file_download.php?Pact=FileDownLoad&Pval=ZWtrcGtnYGRoY2NpamZlZ2pia3GFfn13 (458 × 298 px)
+  image: "/assets/watermarks/must.png"
+  width: 60 # %

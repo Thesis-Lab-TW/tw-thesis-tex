@@ -11,3 +11,7 @@ university-en: "Yuanpei University of Medical Technology"
 layout:
   font-size: 14
   margin: {top: 2.5, bottom: 2.5, left: 3, right: 2}
+
+watermark: # official: https://cloud.ncl.edu.tw/school_file_download.php?Pact=FileDownLoad&Pval=ZWNmcGpvYmJkaGNoY25hZ2dpZ2triXl/dw== (326 × 370 px)
+  image: "/assets/watermarks/ypu.png"
+  width: 50 # %

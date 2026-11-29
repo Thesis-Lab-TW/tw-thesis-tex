@@ -16,3 +16,7 @@ layout:
   margin: {top: 3, bottom: 3, left: 3, right: 2.5}
   heading:
     size: [18, 16, 14, 12]
+
+watermark: # official: https://cloud.ncl.edu.tw/school_file_download.php?Pact=FileDownLoad&Pval=Z2djbWdvYmJkaGNoY25hZ2dpZG1riXl/dw== (227 × 232 px)
+  image: "/assets/watermarks/ydu.jpg"
+  width: 50 # %

@@ -9,3 +9,7 @@
 
 university: 中山醫學大學
 university-en: Chung Shan Medical University
+
+watermark: # official: https://cloud.ncl.edu.tw/school_file_download.php?Pact=FileDownLoad&Pval=aGNqcGdvYmJkaGNoY25hZ2dpZGxriXl/dw== (1935 × 2038 px)
+  image: "/assets/watermarks/csmu.jpg"
+  width: 50 # %

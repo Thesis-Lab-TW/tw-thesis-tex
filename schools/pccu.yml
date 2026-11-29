@@ -20,3 +20,7 @@ cover:
     university-en: 14
     title: 18
     title-en: 14
+
+watermark: # official: https://libdoc.pccu.edu.tw/image/logo-lib.jpg (323 × 293 px)
+  image: "/assets/watermarks/pccu.jpg"
+  width: 50 # %

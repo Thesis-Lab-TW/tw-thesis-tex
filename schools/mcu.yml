@@ -9,3 +9,7 @@
 
 university: "銘傳大學"
 university-en: "Ming Chuan University"
+
+watermark: # official: https://cloud.ncl.edu.tw/school_file_download.php?Pact=FileDownLoad&Pval=ZGRpbmlvYmJkaGNoY25hZ2dqYnBriXl/dw== (220 × 220 px)
+  image: "/assets/watermarks/mcu.pdf"
+  width: 100 # %

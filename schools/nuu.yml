@@ -15,3 +15,8 @@ university-en: "National United University"
 
 sections:
   acknowledgement: "誌謝辭"
+
+watermark: # official: https://cloud.ncl.edu.tw/school_file_download.php?Pact=FileDownLoad&Pval=a2JqamtnYGRoY2NpamZlZ2pnZnGFfn13 (528 × 562 px)
+  image: "/assets/watermarks/nuu.jpg"
+  width: 50 # %
+  opacity: 15 # %, washed out so the text stays readable

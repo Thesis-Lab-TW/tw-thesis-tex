@@ -14,3 +14,8 @@ university-en: "National Taiwan University of Sport"
 
 outline:
   page-numbering: "I"
+
+watermark: # official: https://ndltdcc.ncl.edu.tw/userfiles/NTCP0/files/%E6%A0%A1%E5%BE%BD%E6%B5%AE%E6%B0%B4%E5%8D%B0.png (124 × 155 px)
+  image: "/assets/watermarks/ntus.png"
+  width: 50 # %
+  opacity: 15 # %, washed out so the text stays readable

@@ -25,3 +25,7 @@ cover:
     title: 24
 outline:
   title-size: 20
+
+watermark: # official: http://academic.stust.edu.tw/Sysid/academic/files/DegreeExamination/add_watermark_files/STUST_LOGO.jpg (257 × 216 px)
+  image: "/assets/watermarks/stust.jpg"
+  width: 50 # %

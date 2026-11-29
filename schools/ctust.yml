@@ -28,3 +28,7 @@ layout:
     table: top
 outline:
   page-numbering: I
+
+watermark: # official: https://cloud.ncl.edu.tw/upload_file/31/14842040531.jpg (246 × 246 px)
+  image: "/assets/watermarks/ctust.jpg"
+  width: 50 # %

@@ -9,3 +9,7 @@
 
 university: "東吳大學"
 university-en: "Soochow University"
+
+watermark: # official: https://cloud.ncl.edu.tw/school_file_download.php?Pact=FileDownLoad&Pval=ZGpja2pvYmJkaGNoY25hZ2dpZ2triXl/dw== (310 × 263 px)
+  image: "/assets/watermarks/scu.jpg"
+  width: 50 # %

@@ -18,3 +18,8 @@ cover:
     bottom: 2
     left: 2
     right: 2
+
+watermark: # official: https://ba.au.edu.tw/var/file/43/1043/img/3398/547976363.jpg (800 × 626 px)
+  image: "/assets/watermarks/au.jpg"
+  width: 50 # %
+  opacity: 15 # %, washed out so the text stays readable

@@ -7,3 +7,8 @@
 
 university: "中華醫事科技大學"
 university-en: "Chung Hwa University of Medical Technology"
+
+watermark: # official: https://lis.hwai.edu.tw/var/file/1/1001/img/312/583249972.png (707 × 699 px)
+  image: "/assets/watermarks/hwai.png"
+  width: 50 # %
+  opacity: 15 # %, washed out so the text stays readable

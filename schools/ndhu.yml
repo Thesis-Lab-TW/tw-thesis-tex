@@ -24,3 +24,8 @@ cover:
     author: 22
     advisor: 22
     date: 22
+
+watermark: # official: https://cloud.ncl.edu.tw/school_file_download.php?Pact=FileDownLoad&Pval=Z2locGRvYmJkaGNoY25hZ2dpZGxriXl/dw== (189 × 189 px)
+  image: "/assets/watermarks/ndhu.png"
+  width: 50 # %
+  opacity: 15 # %, washed out so the text stays readable

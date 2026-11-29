@@ -9,3 +9,7 @@
 
 university: 佛光大學
 university-en: Fo Guang University
+
+watermark: # official: https://ndltdcc.ncl.edu.tw/userfiles/FGU00/files/logo.pdf (123 × 122 px)
+  image: "/assets/watermarks/fgu.png"
+  width: 50 # %

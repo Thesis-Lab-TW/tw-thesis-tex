@@ -21,3 +21,7 @@ cover:
     right: 3
   size:
     title: 26
+
+watermark: # official: https://lib.ntcu.edu.tw/storage/media/hYMTig5EVYmVk572ZNfx1Yebx8L4tBr5GbeWzb7k.pdf (PDF（未含點陣影像）)
+  image: "/assets/watermarks/ntcu.pdf"
+  width: 50 # %

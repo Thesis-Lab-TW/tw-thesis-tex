@@ -12,3 +12,7 @@ university-en: "Kaohsiung Medical University"
 
 layout:
   font-size: 14
+
+watermark: # official: https://cloud.ncl.edu.tw/school_file_download.php?Pact=FileDownLoad&Pval=ZGZla2JvYmJkaGNoY25hZ2dqY25riXl/dw== (224 × 224 px)
+  image: "/assets/watermarks/kmu.png"
+  width: 50 # %

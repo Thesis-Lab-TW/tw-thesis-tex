@@ -9,3 +9,7 @@
 
 university: 長榮大學
 university-en: Chang Jung Christian University
+
+watermark: # official: https://cloud.ncl.edu.tw/school_file_download.php?Pact=FileDownLoad&Pval=Y2dkbWhvYmJkaGNoY25hZ2dqY21riXl/dw== (1400 × 1404 px)
+  image: "/assets/watermarks/cjcu.jpg"
+  width: 50 # %

@@ -16,3 +16,7 @@ cover:
   size:
     title: 18
     title-en: 18
+
+watermark: # official: https://cloud.ncl.edu.tw/school_file_download.php?Pact=FileDownLoad&Pval=Z2Zpb2tnYGRoY2NpamZlZ2pjaXGFfn13 (465 × 414 px)
+  image: "/assets/watermarks/nhu.pdf"
+  width: 100 # %

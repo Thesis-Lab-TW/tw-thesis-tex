@@ -16,3 +16,8 @@ cover:
     author: 16
     advisor: 16
     date: 16
+
+watermark: # official: https://cloud.ncl.edu.tw/school_file_download.php?Pact=FileDownLoad&Pval=ZGJrb2lvYmJkaGNoY25hZ2dpZGxriXl/dw== (920 × 920 px)
+  image: "/assets/watermarks/ctu.jpg"
+  width: 50 # %
+  opacity: 15 # %, washed out so the text stays readable

@@ -7,3 +7,8 @@
 
 university: "馬偕醫學大學"
 university-en: "MacKay Medical University"
+
+watermark: # official: https://cloud.ncl.edu.tw/school_file_download.php?Pact=FileDownLoad&Pval=aGRobGVvYmJkaGNoY25hZ2dqZ2triXl/dw== (268 × 340 px)
+  image: "/assets/watermarks/mmu.png"
+  width: 50 # %
+  opacity: 15 # %, washed out so the text stays readable

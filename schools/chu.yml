@@ -25,3 +25,7 @@ cover:
     author: 20
     advisor: 20
     date: 20
+
+watermark: # official: https://ce.chu.edu.tw/app/index.php?Action=downloadfile&file=WVhSMFlXTm9Mek0xTDNCMFlWODBORE16WHpVNE1UUXlOakpmTkRBMU1UY3VhbkJu&fname=WSGGIGGHUS0041YXLOLKUSJGFCDGWT14YSB0SSHC41GD34TSA0QOYSB4OOHG50ECGCWWXT0500FGTX24YWSWQLYS (500 × 500 px)
+  image: "/assets/watermarks/chu.jpg"
+  width: 50 # %

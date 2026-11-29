@@ -24,3 +24,7 @@ cover:
     author: 24
     advisor: 24
     date: 24
+
+watermark: # official: https://cloud.ncl.edu.tw/school_file_download.php?Pact=FileDownLoad&Pval=ZWJiamhvYmJkaGNoY25hZ2dqYnBriXl/dw== (220 × 220 px)
+  image: "/assets/watermarks/cycu.jpg"
+  width: 50 # %

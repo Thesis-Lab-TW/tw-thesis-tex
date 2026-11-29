@@ -14,3 +14,7 @@ layout:
   font-size: 14
   line-height: 1.5
   margin: {top: 2.5, bottom: 2.5, left: 3, right: 2}
+
+watermark: # official: https://oli.tnu.edu.tw/uploads/asset/data/63ec5f181d41c809eb0038e2/%E6%B5%AE%E6%B0%B4%E5%8D%B0NEW-TNU-WaterMark.jpg (200 × 200 px)
+  image: "/assets/watermarks/tnu.jpg"
+  width: 50 # %

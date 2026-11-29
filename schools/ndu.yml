@@ -13,3 +13,7 @@
 
 university: "國防大學"
 university-en: "National Defense University"
+
+watermark: # official: https://cloud.ncl.edu.tw/school_file_download.php?Pact=FileDownLoad&Pval=Y2hpa2tnYGRoY2NpamZlZ2pnZ3GFfn13 (413 × 591 px)
+  image: "/assets/watermarks/ndu.jpg"
+  width: 100 # %

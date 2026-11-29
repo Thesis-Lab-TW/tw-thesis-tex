@@ -13,3 +13,7 @@ university-en: "Kun Shan University"
 layout:
   font-latin: ["Times New Roman", "Tinos"]
   font-cjk: ["PMingLiU", "Noto Serif CJK TC"]
+
+watermark: # official: https://cloud.ncl.edu.tw/school_file_download.php?Pact=FileDownLoad&Pval=ZGljcGtnYGRoY2NpamZlZ2pjaHGFfn13 (205 × 200 px)
+  image: "/assets/watermarks/ksu.jpg"
+  width: 50 # %

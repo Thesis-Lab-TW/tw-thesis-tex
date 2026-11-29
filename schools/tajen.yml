@@ -31,3 +31,8 @@ layout:
     - left
 outline:
   page-numbering: I
+
+watermark: # official: https://r03.tajen.edu.tw/var/file/52/1052/img/1630/393090404.odt (936 × 1170 px)
+  image: "/assets/watermarks/tajen.jpg"
+  width: 50 # %
+  opacity: 15 # %, washed out so the text stays readable

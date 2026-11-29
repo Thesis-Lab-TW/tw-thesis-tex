@@ -10,3 +10,8 @@
 
 university: 亞洲大學
 university-en: Asia University
+
+watermark: # official: https://cloud.ncl.edu.tw/school_file_download.php?Pact=FileDownLoad&Pval=ZmZlbWtnYGRoY2NpamZlZ2lkZ3GFfn13 (550 × 550 px)
+  image: "/assets/watermarks/asia.jpg"
+  width: 50 # %
+  opacity: 15 # %, washed out so the text stays readable

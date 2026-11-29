@@ -25,3 +25,7 @@ cover:
     org-en: 16
     title: 22
     date: 16
+
+watermark: # official: https://www.ncyu.edu.tw/lib/Contents?nodeId=49871 (1450 × 1450 px)
+  image: "/assets/watermarks/ncyu.png"
+  width: 50 # %

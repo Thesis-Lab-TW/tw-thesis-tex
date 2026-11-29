@@ -15,3 +15,7 @@ layout:
     top: 3.5
     left: 4
     right: 2
+
+watermark: # official: https://cloud.ncl.edu.tw/school_file_download.php?Pact=FileDownLoad&Pval=Y2lpa2dvYmJkaGNoY25hZ2dpZ2triXl/dw== (200 × 200 px)
+  image: "/assets/watermarks/yzu.png"
+  width: 50 # %

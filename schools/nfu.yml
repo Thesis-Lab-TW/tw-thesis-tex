@@ -27,3 +27,7 @@ layout:
     - left
 page-number:
   format: -{page}-
+
+watermark: # official: https://cloud.ncl.edu.tw/school_file_download.php?Pact=FileDownLoad&Pval=Y2ZnaGNvYmJkaGNoY25hZ2dpZGxriXl/dw== (375 × 252 px)
+  image: "/assets/watermarks/nfu.jpg"
+  width: 50 # %

@@ -9,3 +9,7 @@
 
 university: "東海大學"
 university-en: "Tunghai University"
+
+watermark: # official: https://ndltdcc.ncl.edu.tw/userfiles/THU00/files/watermark.pdf (355 × 363 px)
+  image: "/assets/watermarks/thu.pdf"
+  width: 50 # %

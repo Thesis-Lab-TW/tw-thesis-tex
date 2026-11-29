@@ -12,3 +12,7 @@ layout:
   font-size: 14
   line-height: 2
   margin: {top: 2.5, bottom: 2.5, left: 3, right: 2}
+
+watermark: # official: https://cloud.ncl.edu.tw/school_file_download.php?Pact=FileDownLoad&Pval=ZWhmamVvYmJkaGNoY25hZ2dqY21riXl/dw== (185 × 270 px)
+  image: "/assets/watermarks/meiho.jpg"
+  width: 45 # %

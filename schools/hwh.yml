@@ -8,3 +8,8 @@
 
 university: "華夏科技大學"
 university-en: "Hwa Hsia University of Technology"
+
+watermark: # official: https://cloud.ncl.edu.tw/school_file_download.php?Pact=FileDownLoad&Pval=amNoamtnYGRoY2NpamZlZ2pnZ3GFfn13 (1250 × 1250 px)
+  image: "/assets/watermarks/hwh.png"
+  width: 50 # %
+  opacity: 15 # %, washed out so the text stays readable

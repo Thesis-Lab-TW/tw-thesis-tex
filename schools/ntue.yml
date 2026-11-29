@@ -23,3 +23,7 @@ cover:
   size:
     university-en: 14
     title: 18
+
+watermark: # official: https://ndltdcc.ncl.edu.tw/userfiles/NTPTC/files/watermark_ntue.jpg (198 × 186 px)
+  image: "/assets/watermarks/ntue.jpg"
+  width: 50 # %

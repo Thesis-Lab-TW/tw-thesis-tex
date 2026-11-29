@@ -26,3 +26,7 @@ layout:
     table: "top"
   heading:
     size: [20, 18, 16, 12]
+
+watermark: # official: https://cloud.ncl.edu.tw/school_file_download.php?Pact=FileDownLoad&Pval=aGtoamtnYGRoY2NpamZlZ2pjaXGFfn13 (512 × 512 px)
+  image: "/assets/watermarks/nutn.jpg"
+  width: 50 # %

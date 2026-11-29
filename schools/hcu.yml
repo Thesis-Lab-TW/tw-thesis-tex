@@ -27,3 +27,7 @@ cover:
     author: 20
     advisor: 20
     date: 20
+
+watermark: # official: https://www.hcu.edu.tw/ap/Download.aspx?aid=0B2397387C8040448F90989E2E6B68D2 (265 × 259 px)
+  image: "/assets/watermarks/hcu.pdf"
+  width: 50 # %

@@ -19,3 +19,7 @@ layout:
     right: 2.5
 outline:
   page-numbering: "I"
+
+watermark: # official: https://cloud.ncl.edu.tw/school_file_download.php?Pact=FileDownLoad&Pval=Y2ljamVvYmJkaGNoY25hZ2dpZGxriXl/dw== (1116 × 1116 px)
+  image: "/assets/watermarks/cyut.jpg"
+  width: 50 # %

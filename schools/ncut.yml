@@ -24,3 +24,7 @@ layout:
     - left
 page-number:
   format: -{page}-
+
+watermark: # official: https://cloud.ncl.edu.tw/school_file_download.php?Pact=FileDownLoad&Pval=Y2lmaWVvYmJkaGNoY25hZ2dpZGxriXl/dw== (550 × 550 px)
+  image: "/assets/watermarks/ncut.jpg"
+  width: 50 # %

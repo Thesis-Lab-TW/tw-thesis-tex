@@ -9,3 +9,7 @@
 
 university: "逢甲大學"
 university-en: "Feng Chia University"
+
+watermark: # official: https://web.lib.fcu.edu.tw/library/sites/default/files/2023-06/fcu_watermark_rev1031216.jpeg (198 × 198 px)
+  image: "/assets/watermarks/fcu.jpg"
+  width: 50 # %

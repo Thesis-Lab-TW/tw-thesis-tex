@@ -24,3 +24,8 @@ layout:
     - 14
     - 12
     weight: bold
+
+watermark: # official: https://ba.ctbctech.edu.tw/app/index.php?Action=downloadfile&file=WVhSMFlXTm9MelUwTDNCMFlWOHhNekkxT0Y4NE1EZzFOemczWHpnd05qZzFMbXB3Wnc9PQ==&fname=WSGGIGGHUS0041YXLOLKUSJGFCDGWT14YSB0SSHC41GDWSTSOKB0YSTWECOK30SWYWCCCD11VSPKDHDH (900 × 247 px)
+  image: "/assets/watermarks/ctbctech.jpg"
+  width: 60 # %
+  opacity: 15 # %, washed out so the text stays readable

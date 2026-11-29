@@ -27,3 +27,8 @@ cover:
     advisor: 16
     date: 16
   date-en: "{month-name} {year}"
+
+watermark: # official: https://cloud.ncl.edu.tw/school_file_download.php?Pact=FileDownLoad&Pval=amllaGtnYGRoY2NpamZlZ2pjaXGFfn13 (88 × 103 px)
+  image: "/assets/watermarks/nptu.jpg"
+  width: 35 # %
+  opacity: 15 # %, washed out so the text stays readable

@@ -7,3 +7,7 @@
 
 university: "康寧大學"
 university-en: "University of Kang Ning"
+
+watermark: # official: https://cloud.ncl.edu.tw/school_file_download.php?Pact=FileDownLoad&Pval=aGZibGtnYGRoY2NpamZlZ2lnZnGFfn13 (428 × 476 px)
+  image: "/assets/watermarks/ukn.png"
+  width: 50 # %

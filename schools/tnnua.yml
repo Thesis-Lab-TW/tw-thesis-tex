@@ -29,3 +29,7 @@ cover:
     date: 20
   weight:
     title-en: "regular"
+
+watermark: # official: https://cloud.ncl.edu.tw/school_file_download.php?Pact=FileDownLoad&Pval=Y2lpbmVvYmJkaGNoY25hZ2dqY25riXl/dw== (354 × 283 px)
+  image: "/assets/watermarks/tnnua.jpg"
+  width: 50 # %

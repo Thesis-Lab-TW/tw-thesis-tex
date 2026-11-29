@@ -11,3 +11,7 @@ university: 中國醫藥大學
 university-en: China Medical University
 outline:
   page-numbering: I
+
+watermark: # official: https://cloud.ncl.edu.tw/school_file_download.php?Pact=FileDownLoad&Pval=ZGtkbGdvYmJkaGNoY25hZ2dpZGxriXl/dw== (338 × 344 px)
+  image: "/assets/watermarks/cmu.jpg"
+  width: 50 # %

@@ -9,3 +9,8 @@
 
 university: "實踐大學"
 university-en: "Shih Chien University"
+
+watermark: # official: https://fscd.usc.edu.tw/var/file/86/1086/img/230/247033699.png (473 × 472 px)
+  image: "/assets/watermarks/usc.png"
+  width: 50 # %
+  opacity: 15 # %, washed out so the text stays readable

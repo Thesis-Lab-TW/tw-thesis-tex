@@ -12,3 +12,7 @@
 
 university: "國立臺灣藝術大學"
 university-en: "National Taiwan University of Arts"
+
+watermark: # official: https://cloud.ncl.edu.tw/school_file_download.php?Pact=FileDownLoad&Pval=Y2RkZ2ZvYmJkaGNoY25hZ2dpZ2triXl/dw== (557 × 106 px)
+  image: "/assets/watermarks/ntua.png"
+  width: 60 # %

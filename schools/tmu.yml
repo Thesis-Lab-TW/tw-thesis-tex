@@ -9,3 +9,7 @@
 
 university: 臺北醫學大學
 university-en: Taipei Medical University
+
+watermark: # official: https://cloud.ncl.edu.tw/school_file_download.php?Pact=FileDownLoad&Pval=Y2lqbmFvYmJkaGNoY25hZ2dpZ2triXl/dw== (945 × 954 px)
+  image: "/assets/watermarks/tmu.jpg"
+  width: 50 # %

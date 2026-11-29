@@ -9,3 +9,7 @@
 
 university: 台南應用科技大學
 university-en: Tainan University of Technology
+
+watermark: # official: https://www.airitietds.com/ETDS/Home/ViewFile/2019050014 (421 × 409 px)
+  image: "/assets/watermarks/tut.jpg"
+  width: 50 # %

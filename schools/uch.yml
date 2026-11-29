@@ -17,3 +17,8 @@ layout:
     top: 2.5
     bottom: 2.5
     right: 2
+
+watermark: # official: http://www.ib.uch.edu.tw/uploads/asset/data/678072e3e80c7c55c500014f/uchlogo_only.pdf (PDF（未含點陣影像）)
+  image: "/assets/watermarks/uch.pdf"
+  width: 50 # %
+  opacity: 15 # %, washed out so the text stays readable
