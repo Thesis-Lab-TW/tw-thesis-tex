@@ -69,6 +69,8 @@
 % --------------------------------------------------------------------------
 % luatexja loads its Japanese default fonts, which are not shipped here, so the
 % defaults are pointed at a file that always exists before it is loaded
+% the punctuation metrics file sits next to this class, lua only reads its own search path
+\directlua{package.path = "./?.lua;" .. package.path}
 \def\ltj@stdmcfont{file:lmroman10-regular.otf}
 \def\ltj@stdgtfont{file:lmroman10-regular.otf}
 \RequirePackage{fontspec}
