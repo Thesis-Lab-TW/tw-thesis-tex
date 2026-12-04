@@ -37,8 +37,10 @@
 \RequirePackage{etoolbox}
 % \ifstrequal does not expand its arguments, so \ifstrequal{\twget{k}}{top}
 % never matches; this does
+% string compare that stays expandable inside tables, pdftexcmds does it with \luafunction on LuaTeX
+\RequirePackage{pdftexcmds}
 \newcommand\twifstr[2]{%
-  \ifnum\directlua{tex.sprint(("\luaescapestring{\unexpanded\expandafter{\expanded{#1}}}"=="\luaescapestring{\unexpanded\expandafter{\expanded{#2}}}") and 0 or 1)}=\z@
+  \ifnum\pdf@strcmp{#1}{#2}=\z@
     \expandafter\@firstoftwo\else\expandafter\@secondoftwo\fi}
 \RequirePackage{ifthen}
 \RequirePackage{xcolor}
