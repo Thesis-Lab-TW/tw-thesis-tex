@@ -249,6 +249,9 @@
     \par\vspace{0.5em}\noindent\begin{minipage}{\linewidth}\raggedright
       {\fontsize{10.8}{16.2}\selectfont\tw@tblnoteslabel\tw@tblnotes}\end{minipage}}}
 
+% the caption under a table reaches \captionof expanded, a macro name would end up in the aux file as the label text
+\def\tw@capbelow#1{\captionof{table}{#1}}
+
 \NewDocumentEnvironment{tbl}{O{} m m m}{%
   \tw@tblinit{#1}%
   \def\tw@tcap{#2}\def\tw@tlab{#3}%
@@ -258,7 +261,7 @@
   \ifdefempty\tw@tblwidth{\begin{tabular}{#4}}{\begin{tabularx}{\tw@tblwidth}{#4}}}{%
   \ifdefempty\tw@tblwidth{\end{tabular}}{\end{tabularx}}\par
   \tw@tblend
-  \twifstr{\twget{d.caption.table}}{top}{}{\vspace{0.3em}\captionof{table}{\tw@tcap}\ifblank{\tw@tlab}{}{\label{\tw@tlab}}}%
+  \twifstr{\twget{d.caption.table}}{top}{}{\vspace{0.3em}\expandafter\tw@capbelow\expandafter{\tw@tcap}\ifblank{\tw@tlab}{}{\label{\tw@tlab}}}%
   \end{minipage}\par\addvspace{0.8em}}
 
 \NewDocumentEnvironment{tlt}{O{} m m m}{%
