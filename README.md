@@ -14,7 +14,7 @@ TW-Thesis 提供臺灣主要大學碩博士論文的 [LaTeX](https://www.latex-p
 
 ### 安裝 LaTeX
 
-這份模板使用 XeLaTeX 編譯。依系統選一種方式安裝 LaTeX 發行版（`brew`、`winget` 需要先有對應的套件管理工具）：
+這份模板使用 LuaLaTeX 編譯。依系統選一種方式安裝 LaTeX 發行版（`brew`、`winget` 需要先有對應的套件管理工具）：
 
 ```bash
 brew install --cask mactex-no-gui   # macOS
@@ -25,7 +25,7 @@ sudo apt install texlive-full       # Debian / Ubuntu
 也可以改用較輕量的 [TinyTeX](https://yihui.org/tinytex/)。裝好後確認能執行：
 
 ```bash
-xelatex --version
+lualatex --version
 ```
 
 LaTeX 讀不了 YAML，所以 `config.yml` 要先轉成 LaTeX 巨集。這由專案裡的 `scripts/gen.lua` 負責，它用 TeX 自帶的 `texlua` 執行，**不需要另外安裝 Python 或其他工具**。
@@ -66,13 +66,13 @@ cd my-thesis
 
 ```bash
 texlua scripts/gen.lua
-latexmk -xelatex main.tex
+latexmk -lualatex main.tex
 ```
 
 第一行讀取 `config.yml` 與 `schools/`，產生私有的 `.tw-thesis-config.tex`，並把 Hayagriva 文獻檔轉成 CSL JSON；修改設定檔或文獻檔後都要重新執行一次。第二行才是編譯，完成後根目錄會出現 `main.pdf`。打開它，確認封面、目次與內文的中英文字型等內容均可正常顯示。
 
 - 專案附帶的字型（EB Garamond、Tinos、教育部標準楷書）放在 `fonts/`，由 `tw-thesis.cls` 直接依檔案載入，不必另外安裝到系統。
-- `latexmk` 會依需要自動重跑 XeLaTeX，並在每次編譯後呼叫 `citeproc-lua`，讓目次、交叉引用與參考文獻都解開。
+- `latexmk` 會依需要自動重跑 LuaLaTeX，並在每次編譯後呼叫 `citeproc-lua`，讓目次、交叉引用與參考文獻都解開。
 - 編譯成功時終端機不會輸出任何東西，有錯誤才會顯示錯誤的檔案與行號。編譯過程的暫存檔都放在隱藏的 `.tw-thesis-build/`，根目錄只會多一個 `main.pdf`。想看 latexmk 的完整輸出，可以設定環境變數 `TW_VERBOSE=1`。
 
 ### 填入資訊
@@ -142,13 +142,13 @@ make watch
 
 監看模式的輸出跟 `typst watch` 一樣簡潔：每次存檔顯示 `compiling ...` 與 `compiled successfully`，有錯誤才會列出檔案與行號，修好後就恢復安靜。
 
-用 VS Code 的話，安裝 [LaTeX Workshop](https://marketplace.visualstudio.com/items?itemName=James-Yu.latex-workshop) 擴充套件，並在它的編譯流程中選用 `latexmk`（XeLaTeX），就能直接預覽。
+用 VS Code 的話，安裝 [LaTeX Workshop](https://marketplace.visualstudio.com/items?itemName=James-Yu.latex-workshop) 擴充套件，並在它的編譯流程中選用 `latexmk`（LuaLaTeX），就能直接預覽。
 
 交稿如果需要浮水印，要先在設定檔指定浮水印圖片（第二章有寫），再用下面的指令編譯：
 
 ```bash
 texlua scripts/gen.lua
-latexmk -g -xelatex -usepretex='\def\twwatermark{1}' main.tex
+latexmk -g -lualatex -usepretex='\def\twwatermark{1}' main.tex
 ```
 
 若有安裝 `make` 或 [`just`](https://github.com/casey/just)，上面流程可以縮短為：
@@ -302,7 +302,7 @@ make clean     # 刪掉 main.pdf 與暫存檔
 | `i18n/` | 其他語言範例檔 |
 | `scripts/` | 把 `config.yml` 轉成 LaTeX 巨集的 Lua 程式（用 `texlua` 執行） |
 | `tw-thesis.cls`、`tw-thesis.sty` | 模板本體：文件類別，以及圖片、表格、程式碼等工具 |
-| `Makefile`、`justfile`、`latexmkrc` | 編譯指令；`latexmkrc` 設定 XeLaTeX、`citeproc-lua` 與輸出格式 |
+| `Makefile`、`justfile`、`latexmkrc` | 編譯指令；`latexmkrc` 設定 LuaLaTeX、`citeproc-lua` 與輸出格式 |
 | `fonts/`、`assets/`、`docs/` | 字型、浮水印、各校規範 PDF |
 
 ## 貢獻

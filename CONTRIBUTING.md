@@ -22,7 +22,7 @@
 6. 用該校設定編譯，逐頁對照規範，確認 0 個錯誤：
 
    ```bash
-   texlua scripts/gen.lua && latexmk -xelatex main.tex
+   texlua scripts/gen.lua && latexmk -lualatex main.tex
    ```
 
 要讓自動提醒涵蓋新學校，還需要到 [tw-thesis-updater](https://github.com/TW-Thesis/tw-thesis-updater) 的 `sources.json` 加上規範網址，這是另一個 repo。
@@ -46,7 +46,7 @@
 
 1. Fork 後建立新分支，一個 PR 只做一件事。
 2. commit 訊息用一句話說明「為什麼改」。
-3. 確認 `texlua scripts/gen.lua && latexmk -xelatex main.tex` 沒有錯誤。
+3. 確認 `texlua scripts/gen.lua && latexmk -lualatex main.tex` 沒有錯誤。
 4. 填寫 PR 範本裡的檢查項目。
 
 ## 授權

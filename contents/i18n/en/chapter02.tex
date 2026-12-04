@@ -23,7 +23,7 @@ To use another font from the system or from your department, enter its name in \
 \begin{tlt}[notes={When in doubt, always go by the name that \texttt{fc-list} prints.}]{Looking up a font family name}{tbl:font-name}{L{0.28\linewidth}L{0.62\linewidth}}
 Situation & How to look it up \\
 \midrule
-A font already installed on the system & Run \code{fc-list : family}; the printed name is the family name \XeLaTeX{} actually reads, and entering it in the config is the most reliable. \\
+A font already installed on the system & Run \code{fc-list : family}; the printed name is the family name \LuaLaTeX{} actually reads, and entering it in the config is the most reliable. \\
 Fonts installed on macOS & Open Font Book and select the font to see its name. \\
 Fonts installed on Windows & Open ``Settings $\rightarrow$ Personalization $\rightarrow$ Fonts'' and click into the font's page to see the name. \\
 Downloaded from Google Fonts etc. & The name shown on the page is usually the family name, but install the font on the system after downloading and confirm it once with \code{fc-list}. \\
@@ -190,5 +190,5 @@ Without \code{make}, you can also run the commands below in the project root; th
 
 \begin{lstlisting}[language=bash]
 texlua scripts/gen.lua
-latexmk -g -xelatex -usepretex='\def\twwatermark{1}' main.tex
+latexmk -g -lualatex -usepretex='\def\twwatermark{1}' main.tex
 \end{lstlisting}

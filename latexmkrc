@@ -1,13 +1,13 @@
-# latexmk setup: XeLaTeX, with citeproc-lua (citation-style-language) doing
+# latexmk setup: LuaLaTeX, with citeproc-lua (citation-style-language) doing
 # the job BibTeX would, and output in the style of `typst compile` / `typst watch`.
 #
 # citeproc-lua reads main.aux and the bibliography resources named in it and
-# writes main.bbl, which the next XeLaTeX pass typesets. It runs after every
-# XeLaTeX pass, so a changed .bib, .yml, .json or .csl is picked up as well as a
-# changed citation: latexmk sees main.bbl change and runs XeLaTeX again until
+# writes main.bbl, which the next LuaLaTeX pass typesets. It runs after every
+# LuaLaTeX pass, so a changed .bib, .yml, .json or .csl is picked up as well as a
+# changed citation: latexmk sees main.bbl change and runs LuaLaTeX again until
 # nothing moves.
 #
-# Output: latexmk's own chatter and XeLaTeX's transcript go to
+# Output: latexmk's own chatter and LuaLaTeX's transcript go to
 # .tw-thesis-build/latexmk.out and .tw-thesis-build/aux/main.log. The terminal
 # only gets what matters:
 #   compile  nothing on success; errors and warnings
@@ -21,11 +21,11 @@ use POSIX qw(strftime);
 use Time::HiRes qw(time);
 
 $| = 1;                  # flush at once so watch mode stays live
-$pdf_mode = 5;           # xelatex
+$pdf_mode = 4;           # lualatex
 $bibtex_use = 0;         # citeproc below replaces BibTeX
 $aux_dir = '.tw-thesis-build/aux';   # .aux .log .toc ... stay out of the project root
 $out_dir = '.';                      # main.pdf stays in it
-$xelatex = 'internal tw_xelatex %O %S';
+$lualatex = 'internal tw_lualatex %O %S';
 $success_cmd = 'internal tw_success';
 $failure_cmd = 'internal tw_failure';
 $clean_ext .= ' bbl xdv';
@@ -132,7 +132,7 @@ sub run_captured {
   return $status;
 }
 
-sub tw_xelatex {
+sub tw_lualatex {
   my ($tex) = grep { !/^-/ } reverse @_;             # main.tex, or \def...\input{main.tex}
   $tex = $1 if $tex =~ /\\input\{([^}]*)\}/;
   (my $base = $tex) =~ s/\.tex$//;
@@ -153,7 +153,7 @@ sub tw_xelatex {
     close $old;
     unlink $old_bbl unless $made_by_citeproc;
   }
-  my $status = run_captured("$base.log", 'xelatex', '-file-line-error', @_);
+  my $status = run_captured("$base.log", 'lualatex', '-file-line-error', @_);
   return $status if $status != 0;
   return 0 unless -f "$base.aux";
   open(my $fh, '<', "$base.aux") or return 0;

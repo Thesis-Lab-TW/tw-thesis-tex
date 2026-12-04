@@ -6,7 +6,7 @@ The source files of this tutorial all live in \code{contents/}, and each chapter
 
 \section{Installing and Compiling}
 
-Before compiling and writing, install a \LaTeX{} distribution. The template is compiled with \XeLaTeX{}; pick \href{https://www.tug.org/texlive/}{TeX Live} (MacTeX on macOS, the TeX Live installer on Windows) or the lighter \href{https://yihui.org/tinytex/}{TinyTeX}. The lines below are different ways to install one; run whichever fits your system. \code{brew} and \code{winget} must already be installed.
+Before compiling and writing, install a \LaTeX{} distribution. The template is compiled with \LuaLaTeX{}; pick \href{https://www.tug.org/texlive/}{TeX Live} (MacTeX on macOS, the TeX Live installer on Windows) or the lighter \href{https://yihui.org/tinytex/}{TinyTeX}. The lines below are different ways to install one; run whichever fits your system. \code{brew} and \code{winget} must already be installed.
 
 \begin{lstlisting}[language=bash]
 brew install --cask mactex-no-gui   # macOS
@@ -24,7 +24,7 @@ Once installed, switch to the project root in a terminal, which is the folder th
 
 \begin{lstlisting}[language=bash]
 texlua scripts/gen.lua
-latexmk -xelatex main.tex
+latexmk -lualatex main.tex
 \end{lstlisting}
 
 The first line reads \code{config.yml} and the school settings and writes \code{.tw-thesis-config.tex}. \LaTeX{} cannot read YAML directly, so this has to be repeated after every change to the config file. The second line is the actual compile; when it finishes, \code{main.pdf} appears in the same folder. Open the PDF and check that Chinese displays correctly. The fonts shipped with the project sit in \code{fonts/} and are loaded by file from \code{tw-thesis.cls}, so there is no need to install them on the system.

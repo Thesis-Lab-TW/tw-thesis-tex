@@ -9,7 +9,7 @@
     Load the template with \string\documentclass{tw-thesis}; the package is read by the class.}%
   \endinput}
 
-\RequirePackage{metalogo}   % \XeLaTeX
+\RequirePackage{metalogo}   % \LuaLaTeX
 \providecommand\BibTeX{B\kern-.05em{\scshape i\kern-.025em b}\kern-.08em\TeX}
 
 % ==========================================================================
@@ -61,7 +61,7 @@
 }
 
 % inline code shares the surrounding text size and baseline
-\NewDocumentCommand\code{v}{{\xeCJKsetup{CJKecglue={}}\ttfamily\color{twcodeblue}#1}}
+\NewDocumentCommand\code{v}{{\ltjsetparameter{xkanjiskip=0pt}\ttfamily\color{twcodeblue}#1}}
 
 % same look as lstlisting, but its own name so a listing can show a
 % lstlisting -- an `\end{lstlisting}` inside would end the outer one

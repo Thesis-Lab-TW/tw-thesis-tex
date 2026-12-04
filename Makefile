@@ -1,12 +1,12 @@
 # texlua scripts/gen.lua turns config.yml into .tw-thesis-config.tex (and
-# converts Hayagriva bibliographies to CSL JSON), then latexmk runs XeLaTeX and
+# converts Hayagriva bibliographies to CSL JSON), then latexmk runs LuaLaTeX and
 # citeproc-lua (see latexmkrc) as many times as the build needs.
 LATEXMK   ?= latexmk
 # texlua comes with every TeX distribution, so no Python is needed
 TEXLUA    ?= texlua
 MAIN      := main
 OUTPUT    := $(MAIN).pdf
-FLAGS     := -xelatex -interaction=nonstopmode -halt-on-error
+FLAGS     := -lualatex -interaction=nonstopmode -halt-on-error
 
 # watermark is off unless this is passed
 RELEASE   := -usepretex='\def\twwatermark{1}'

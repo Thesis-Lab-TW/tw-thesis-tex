@@ -6,7 +6,7 @@
 
 \section{安裝與編譯}
 
-在正式開始編譯與撰寫之前，需先安裝 \LaTeX{} 發行版。這份模板使用 \XeLaTeX{} 編譯，發行版請選擇 \href{https://www.tug.org/texlive/}{TeX Live}（macOS 可用 MacTeX，Windows 可用 TeX Live 安裝程式），或較輕量的 \href{https://yihui.org/tinytex/}{TinyTeX}。下面是不同的安裝方式，依自己的環境選一行執行即可；使用 \code{brew} 或 \code{winget} 前，電腦上須先有對應的套件管理工具。
+在正式開始編譯與撰寫之前，需先安裝 \LaTeX{} 發行版。這份模板使用 \LuaLaTeX{} 編譯，發行版請選擇 \href{https://www.tug.org/texlive/}{TeX Live}（macOS 可用 MacTeX，Windows 可用 TeX Live 安裝程式），或較輕量的 \href{https://yihui.org/tinytex/}{TinyTeX}。下面是不同的安裝方式，依自己的環境選一行執行即可；使用 \code{brew} 或 \code{winget} 前，電腦上須先有對應的套件管理工具。
 
 \begin{lstlisting}[language=bash]
 brew install --cask mactex-no-gui   # macOS
@@ -24,7 +24,7 @@ tlmgr install citation-style-language
 
 \begin{lstlisting}[language=bash]
 texlua scripts/gen.lua
-latexmk -xelatex main.tex
+latexmk -lualatex main.tex
 \end{lstlisting}
 
 第一行讀取 \code{config.yml} 與學校設定，產生 \code{.tw-thesis-config.tex}；因為 \LaTeX{} 不能直接讀 YAML，所以每次修改設定檔後都要重新執行一次。第二行才是編譯，完成後會在同一個資料夾產生 \code{main.pdf}。打開 PDF，確認中文能正常顯示。專案附帶的字型放在 \code{fonts/}，編譯時由 \code{tw-thesis.cls} 直接依檔案載入，不必另外安裝到系統。

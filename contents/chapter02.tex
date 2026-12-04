@@ -23,7 +23,7 @@ layout:
 \begin{tlt}[notes={不確定時，一律以 \texttt{fc-list} 印出的名稱為準。}]{查詢字型家族名稱}{tbl:font-name}{L{0.28\linewidth}L{0.62\linewidth}}
 情境 & 查詢方式 \\
 \midrule
-已經安裝在系統的字型 & 執行 \code{fc-list : family}，印出的名稱就是 \XeLaTeX{} 實際讀到的家族名，直接填入設定檔最準確。 \\
+已經安裝在系統的字型 & 執行 \code{fc-list : family}，印出的名稱就是 \LuaLaTeX{} 實際讀到的家族名，直接填入設定檔最準確。 \\
 macOS 已安裝的字型 & 開啟字體簿（Font Book），點選字型後即可看到名稱。 \\
 Windows 已安裝的字型 & 開啟「設定 → 個人化 → 字型」，點進字型頁面即可看到名稱。 \\
 從 Google Fonts 等網站下載 & 頁面上顯示的名稱通常就是家族名，但下載後需先安裝到系統，再用 \code{fc-list} 確認一次。 \\
@@ -190,5 +190,5 @@ watermark:
 
 \begin{lstlisting}[language=bash]
 texlua scripts/gen.lua
-latexmk -g -xelatex -usepretex='\def\twwatermark{1}' main.tex
+latexmk -g -lualatex -usepretex='\def\twwatermark{1}' main.tex
 \end{lstlisting}

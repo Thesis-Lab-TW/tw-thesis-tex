@@ -21,7 +21,7 @@ body:
       description: 可以附截圖。請勿附含個人資料的論文內容。
     validations: { required: true }
   - type: input
-    id: xelatex
+    id: lualatex
     attributes:
-      label: XeLaTeX 版本
-      description: 執行 `xelatex --version`
+      label: LuaLaTeX 版本
+      description: 執行 `lualatex --version`

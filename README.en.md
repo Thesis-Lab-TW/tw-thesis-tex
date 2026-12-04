@@ -14,7 +14,7 @@ Follow the steps below to go from nothing to your first PDF. It takes about ten 
 
 ### Install LaTeX
 
-The template is compiled with XeLaTeX. Choose one way to install a LaTeX distribution for your system. `brew` and `winget` need to be installed first.
+The template is compiled with LuaLaTeX. Choose one way to install a LaTeX distribution for your system. `brew` and `winget` need to be installed first.
 
 ```bash
 brew install --cask mactex-no-gui   # macOS
@@ -25,7 +25,7 @@ sudo apt install texlive-full       # Debian / Ubuntu
 The lighter [TinyTeX](https://yihui.org/tinytex/) works too. After installing, check that it works:
 
 ```bash
-xelatex --version
+lualatex --version
 ```
 
 LaTeX cannot read YAML, so `config.yml` is first turned into LaTeX macros. `scripts/gen.lua` does that, and it runs on the `texlua` that comes with TeX, so **you do not need to install Python or anything else**.
@@ -66,13 +66,13 @@ Once you have the project on your computer, try compiling it:
 
 ```bash
 texlua scripts/gen.lua
-latexmk -xelatex main.tex
+latexmk -lualatex main.tex
 ```
 
 The first line reads `config.yml` and `schools/`, writes the private `.tw-thesis-config.tex` and converts Hayagriva bibliographies to CSL JSON; repeat it after every change to the config or the bibliography. The second line is the compile, and a `main.pdf` file will appear in the project root. Open it and check that the cover page, the table of contents and the body text all display correctly, including the Chinese and English fonts.
 
 - The fonts that come with the project (EB Garamond, Tinos and the Ministry of Education Standard Kai typeface) sit in `fonts/` and are loaded by file from `tw-thesis.cls`, so you do not need to install them on your system.
-- `latexmk` reruns XeLaTeX as often as needed and calls `citeproc-lua` after every pass, so the table of contents, cross-references and bibliography all resolve.
+- `latexmk` reruns LuaLaTeX as often as needed and calls `citeproc-lua` after every pass, so the table of contents, cross-references and bibliography all resolve.
 - When the build succeeds the terminal prints nothing; only errors are shown, with the file and line. The temporary files of the build live in the hidden `.tw-thesis-build/`, so the project root only gains a `main.pdf`. To see everything latexmk prints, set the environment variable `TW_VERBOSE=1`.
 
 ### Fill in your information
@@ -142,13 +142,13 @@ make watch
 
 The output of watch mode is as concise as `typst watch`: each save shows `compiling ...` and `compiled successfully`, errors are listed with their file and line, and once you fix them it goes quiet again.
 
-If you use VS Code, install the [LaTeX Workshop](https://marketplace.visualstudio.com/items?itemName=James-Yu.latex-workshop) extension and choose the `latexmk` (XeLaTeX) recipe to preview the document directly.
+If you use VS Code, install the [LaTeX Workshop](https://marketplace.visualstudio.com/items?itemName=James-Yu.latex-workshop) extension and choose the `latexmk` (LuaLaTeX) recipe to preview the document directly.
 
 If your school requires a watermark when you submit, first set the watermark image in the configuration file (this is explained in Chapter 2 of the tutorial), then compile with the following commands:
 
 ```bash
 texlua scripts/gen.lua
-latexmk -g -xelatex -usepretex='\def\twwatermark{1}' main.tex
+latexmk -g -lualatex -usepretex='\def\twwatermark{1}' main.tex
 ```
 
 If you have `make` or [`just`](https://github.com/casey/just) installed, the commands above can be shortened to:
@@ -302,7 +302,7 @@ Official source PDFs are kept in [`docs/`](docs/). Each preset records its evide
 | `i18n/` | Wording that depends on the language (Chinese and English) |
 | `scripts/` | The Lua script (run with `texlua`) that turns `config.yml` into LaTeX macros |
 | `tw-thesis.cls`, `tw-thesis.sty` | The template itself: the document class plus tools for figures, tables and code |
-| `Makefile`, `justfile`, `latexmkrc` | Build commands; `latexmkrc` sets up XeLaTeX, `citeproc-lua` and the output format |
+| `Makefile`, `justfile`, `latexmkrc` | Build commands; `latexmkrc` sets up LuaLaTeX, `citeproc-lua` and the output format |
 | `fonts/`, `assets/`, `docs/` | Fonts, watermarks and each school's regulation PDFs |
 
 ## Contributing

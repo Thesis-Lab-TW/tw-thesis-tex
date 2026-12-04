@@ -5,12 +5,12 @@
 % .tw-thesis-config.tex, which scripts/gen.lua writes from config.yml and
 % schools/*.yml. The companion package tw-thesis.sty, loaded at the end of this
 % class, holds the helpers used in the chapters (figures, tables, code).
-% Build with XeLaTeX from the project root (see Makefile).
+% Build with LuaLaTeX from the project root (see Makefile).
 \NeedsTeXFormat{LaTeX2e}
 \ProvidesClass{tw-thesis}[2026/10/12 Taiwanese thesis class]
 
 \RequirePackage{iftex}
-\RequireXeTeX
+\RequireLuaTeX
 
 % --------------------------------------------------------------------------
 % config access
@@ -38,7 +38,8 @@
 % \ifstrequal does not expand its arguments, so \ifstrequal{\twget{k}}{top}
 % never matches; this does
 \newcommand\twifstr[2]{%
-  \ifnum\strcmp{#1}{#2}=\z@\expandafter\@firstoftwo\else\expandafter\@secondoftwo\fi}
+  \ifnum\directlua{tex.sprint(("\luaescapestring{\unexpanded\expandafter{\expanded{#1}}}"=="\luaescapestring{\unexpanded\expandafter{\expanded{#2}}}") and 0 or 1)}=\z@
+    \expandafter\@firstoftwo\else\expandafter\@secondoftwo\fi}
 \RequirePackage{ifthen}
 \RequirePackage{xcolor}
 \RequirePackage{graphicx}
@@ -66,8 +67,13 @@
 % shipped in fonts/ are matched by name; anything else is looked up on the
 % system, like Typst's --font-path fonts/ plus installed fonts.
 % --------------------------------------------------------------------------
-\RequirePackage[fontset=none,scheme=plain,heading=false]{ctex}
+% luatexja loads its Japanese default fonts, which are not shipped here, so the
+% defaults are pointed at a file that always exists before it is loaded
+\def\ltj@stdmcfont{file:lmroman10-regular.otf}
+\def\ltj@stdgtfont{file:lmroman10-regular.otf}
 \RequirePackage{fontspec}
+\RequirePackage{luatexja-fontspec}
+\RequirePackage{zhnumber}
 
 \def\tw@latin{}
 \def\tw@cjk{}
@@ -94,13 +100,13 @@
       \IfFontExistsTF{#1}{\def\tw@latin{#1}\setmainfont{#1}}{}}}}}{}}
 
 \newcommand\tw@setcjk[2]{% file, path
-  \setCJKmainfont{#1}[Path=#2]\setCJKsansfont{#1}[Path=#2]\setCJKmonofont{#1}[Path=#2]}
+  \setmainjfont{#1}[Path=#2,Scale=1,YokoFeatures={JFM=twplain}]\setsansjfont{#1}[Path=#2,Scale=1,YokoFeatures={JFM=twplain}]\setmonojfont{#1}[Path=#2,Scale=1,YokoFeatures={JFM=twplain}]}
 \newcommand\tw@trycjk[1]{%
   \ifdefempty\tw@cjk{%
     \ifstrequal{#1}{TW-MOE-Std-Kai}{%
       \IfFileExists{fonts/chinese/edukai-5.1.ttf}{%
         \def\tw@cjk{#1}\tw@setcjk{edukai-5.1.ttf}{fonts/chinese/}}{}}{%
-      \IfFontExistsTF{#1}{\def\tw@cjk{#1}\setCJKmainfont{#1}\setCJKsansfont{#1}\setCJKmonofont{#1}}{}}}{}}
+      \IfFontExistsTF{#1}{\def\tw@cjk{#1}\setmainjfont{#1}[Scale=1,YokoFeatures={JFM=twplain}]\setsansjfont{#1}[Scale=1,YokoFeatures={JFM=twplain}]\setmonojfont{#1}[Scale=1,YokoFeatures={JFM=twplain}]}{}}}{}}
 
 \newcounter{tw@i}
 \newcommand\tw@pickfonts{%
@@ -117,9 +123,10 @@
 \tw@pickfonts
 
 % Taiwanese punctuation sits in the middle of the em box
-\xeCJKsetup{PunctStyle=plain}
-% the placeholder circle is in the CJK font, not the Latin one
-\xeCJKDeclareCharClass{CJK}{"2500,"25CB,"25CF,"3007}
+% punctuation stays in the CJK font as the full width marks of the font; the placeholder circle too
+\ltjsetparameter{xkanjiskip={0.25em plus 0.15em minus 0.06em},kanjiskip={0pt plus 0.08\baselineskip}}
+\ltjdefcharrange{9}{"2500,"25CB,"25CF,"3007}
+\ltjsetparameter{jacharrange={+9}}
 
 % the hair gap a `~` opens up inside a title: 目~次 -> 目 次
 \newcommand\twspread{\hspace{\twget{d.title-spread}}}
@@ -397,7 +404,7 @@
 
 \newcommand\tw@entrygap{\addvspace{\twget{d.outline.entry-gap}}}
 \newcommand\tw@entrybold{\ifnum\twget{cfg.outline.entry-bold}=1\bfseries\fi}
-\newcommand\tw@toclead{\titlerule*[0.6pc]{.}\contentspage}
+\def\tw@toclead{\titlerule*[0.6pc]{.}\contentspage}
 
 \titlecontents{chapter}[0pt]{\tw@entrygap\tw@entrybold}%
   {\thecontentslabel\hspace{\twget{d.heading.gap.1}}}{}{\tw@toclead}

@@ -5,13 +5,13 @@ latexmk := "latexmk"
 # texlua comes with every TeX distribution, so no Python is needed
 texlua := "texlua"
 main := "main"
-flags := "-xelatex -interaction=nonstopmode -halt-on-error"
+flags := "-lualatex -interaction=nonstopmode -halt-on-error"
 
 # `just compile` when nothing else is specified
 default: compile
 
 # config.yml, the school preset and the bibliography are converted before every
-# build (see scripts/gen.lua); latexmkrc then runs XeLaTeX and citeproc-lua
+# build (see scripts/gen.lua); latexmkrc then runs LuaLaTeX and citeproc-lua
 generate:
     {{ texlua }} scripts/gen.lua
 
