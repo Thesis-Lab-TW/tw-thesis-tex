@@ -36,3 +36,6 @@ tests/
 .vscode/
 docs/superpowers/
 .superpowers/
+
+# local check output
+build/
