@@ -15,6 +15,6 @@ body:
   - type: checkboxes
     id: help
     attributes:
-      label: 你願意幫忙嗎？
+      label: 您願意幫忙嗎？
       options:
         - label: 我可以協助對照規範、測試編譯結果

@@ -36,14 +36,14 @@ LaTeX 讀不了 YAML，所以 `config.yml` 要先轉成 LaTeX 巨集。這由專
 
 ### 取得專案
 
-這個 repo 是 GitHub 的**範本儲存庫（template repository）**，請用 **Use this template** 建立你自己的論文專案：
+這個 repo 是 GitHub 的**範本儲存庫（template repository）**，請用 **Use this template** 建立您自己的論文專案：
 
 1. 點擊右上角綠色的 **Use this template** 按鈕，選擇 **Create a new repository**。
 2. 填入專案名稱（例如 `my-thesis`），可見度建議選 **Private**。
-3. 建立完成後，把你的新專案 clone 到本機：
+3. 建立完成後，把您的新專案 clone 到本機：
 
 ```bash
-git clone https://github.com/<你的帳號>/my-thesis.git
+git clone https://github.com/<您的帳號>/my-thesis.git
 cd my-thesis
 ```
 
@@ -54,7 +54,7 @@ gh repo create my-thesis --template TW-Thesis/tw-thesis-tex --private --clone
 cd my-thesis
 ```
 
-用範本建立的專案是**全新的版本庫**：只有一個初始提交，不含模板的歷史紀錄，也不會與本 repo 有任何關聯。模板日後的更新不會自動套用到你的專案，需要時可以自行比對新版，再挑選要採用的部分。
+用範本建立的專案是**全新的版本庫**：只有一個初始提交，不含模板的歷史紀錄，也不會與本 repo 有任何關聯。模板日後的更新不會自動套用到您的專案，需要時可以自行比對新版，再挑選要採用的部分。
 
 若不使用 GitHub 的話，也可以在本頁選擇 **Code → Download ZIP**，解壓縮後進入資料夾即可。
 
@@ -130,7 +130,7 @@ contents/
 \citep{kocher99}
 ```
 
-英文版教學放在 `contents/i18n/en/`，不屬於你的論文。想單獨看它的成品（圖表與章節前綴為 Figure、Table、Chapter、Section），執行 `make compile-en`。
+英文版教學放在 `contents/i18n/en/`，不屬於您的論文。想單獨看它的成品（圖表與章節前綴為 Figure、Table、Chapter、Section），執行 `make compile-en`。
 
 ### 編輯與預覽
 

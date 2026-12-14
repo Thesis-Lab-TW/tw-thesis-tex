@@ -55,7 +55,7 @@ make clean      # 刪掉 main.pdf 與編譯過程的暫存檔
 \begin{tlt}[notes={要改格式規則請改 \texttt{schools/}，要改文字內容請改 \texttt{contents/}。}]{目錄與檔案}{tbl:layout}{L{0.24\linewidth}L{0.66\linewidth}}
 路徑 & 用途 \\
 \midrule
-\code{config.yml} & 你的論文資料：題目、作者、系所、日期、關鍵字 \\
+\code{config.yml} & 您的論文資料：題目、作者、系所、日期、關鍵字 \\
 \code{main.tex} & 裝訂順序：前置、各章、參考文獻、附錄 \\
 \code{contents/} & 論文內容。\code{front/} 是摘要與致謝，\code{back/} 是附錄與 \code{.bib} \\
 \code{schools/} & 各校格式設定。\code{default.yml} 是唯一的預設值來源 \\
@@ -183,7 +183,7 @@ school: nccu   # 對應 schools/nccu.yml
 schools/default.yml  <-  schools/<school>.yml  <-  config.yml
 \end{lstlisting}
 
-也就是說，你可以在 \code{config.yml} 裡直接覆蓋任何格式規則，不必去改學校設定檔。設定檔有好幾層，以 \code{layout} 為例，\code{layout} 底下有 \code{margin}，\code{margin} 底下才是上下左右四個邊界。覆蓋時是一項一項比對，僅有實際寫在 \code{config.yml} 的那一項才會被換掉，若無實際指定則維持預設值。
+也就是說，您可以在 \code{config.yml} 裡直接覆蓋任何格式規則，不必去改學校設定檔。設定檔有好幾層，以 \code{layout} 為例，\code{layout} 底下有 \code{margin}，\code{margin} 底下才是上下左右四個邊界。覆蓋時是一項一項比對，僅有實際寫在 \code{config.yml} 的那一項才會被換掉，若無實際指定則維持預設值。
 
 例如下方範例只修改上邊界，其餘三邊仍沿用學校設定：
 

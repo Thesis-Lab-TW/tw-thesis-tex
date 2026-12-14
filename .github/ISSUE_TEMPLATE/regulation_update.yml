@@ -19,4 +19,4 @@ body:
   - type: textarea
     id: changes
     attributes:
-      label: 你注意到哪些項目改了
+      label: 您注意到哪些項目改了
